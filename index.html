@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#5A1226">
+<title>Invitación · Promoción NEXUS 2026 · 6.° “D”</title>
+<meta name="description" content="Invitación a la Promoción NEXUS 2026 del 6.° “D” de la I.E. N° 36149 José Antonio Encinas Franco. Viernes 18 de diciembre, 4:00 p. m., Local GALY, Acobamba.">
+<meta property="og:title" content="Promoción NEXUS 2026 · Estás invitado">
+<meta property="og:description" content="Viernes 18 de diciembre, 4:00 p. m. · Local GALY, Acobamba">
+<meta property="og:image" content="foto-promocion.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Lora:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js','bloqueado')</script>
+<style>
+:root{--vino:#5A1226;--vino2:#470d1d;--oro:#D9B65C;--crema:#F5EBD7;--serif:'Cinzel',Georgia,serif;--texto:'Lora',Georgia,serif;--sans:'Montserrat',Arial,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html.bloqueado,html.bloqueado body{overflow:hidden;height:100%}
+body{margin:0;background:var(--vino);color:var(--crema);font-family:var(--texto);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--crema);outline-offset:3px}
+
+/* ---------- SOBRE ---------- */
+.sobre{position:fixed;inset:0;z-index:100;height:100vh;height:100dvh;overflow:hidden;
+background:#5A1226 repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px);
+transition:transform .9s cubic-bezier(.6,0,.3,1),opacity .9s ease}
+.sobre.sale{transform:translateY(105%);opacity:0;pointer-events:none}
+.pieza{position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(255,255,255,.03) 0 1px,transparent 1px 3px)}
+.lado-i{background-color:#4c0f20;clip-path:polygon(0 0,54% 53%,0 100%)}
+.lado-d{background-color:#561126;clip-path:polygon(100% 0,46% 53%,100% 100%)}
+.fondo{background-color:#681730;clip-path:polygon(0 100%,50% 45%,100% 100%)}
+.solapa{position:absolute;top:0;left:0;width:100%;height:53%;z-index:3;transform-origin:50% 0;transform:perspective(900px) rotateX(0);
+filter:drop-shadow(0 10px 10px rgba(0,0,0,.5));transition:transform .85s cubic-bezier(.5,0,.2,1),z-index 0s .4s}
+.solapa i{display:block;width:100%;height:100%;background:#6f1a31 repeating-linear-gradient(90deg,rgba(255,255,255,.04) 0 1px,transparent 1px 3px);clip-path:polygon(0 0,100% 0,50% 100%)}
+.abriendo .solapa{transform:perspective(900px) rotateX(180deg);z-index:1}
+.sobre-titulo{position:absolute;z-index:4;left:0;right:0;top:calc(env(safe-area-inset-top,0px) + 8%);text-align:center;padding:0 24px;transition:opacity .4s}
+.sobre-titulo p{margin:0}
+.sobre-titulo .a{font-family:var(--sans);font-weight:600;font-size:12px;letter-spacing:.3em;color:var(--oro)}
+.sobre-titulo .b{font-family:var(--serif);font-weight:700;font-size:clamp(30px,10vw,48px);letter-spacing:.06em;color:var(--crema);margin-top:8px!important;line-height:1.15}
+.sobre-titulo .c{font-style:italic;font-size:16px;color:var(--oro);margin-top:10px!important}
+
+/* Botón de música en el sobre */
+.btn-musica{display:inline-flex;align-items:center;gap:8px;margin-top:16px;padding:8px 16px;min-height:38px;
+background:rgba(71,13,29,.78);color:var(--oro);border:1px solid var(--oro);border-radius:999px;
+font-family:var(--sans);font-weight:600;font-size:11px;letter-spacing:.14em;cursor:pointer;
+-webkit-tap-highlight-color:transparent;transition:background .2s,color .2s,transform .15s}
+.btn-musica:hover{background:var(--oro);color:var(--vino2)}
+.btn-musica:active{transform:scale(.97)}
+.btn-musica[aria-pressed="true"]{background:var(--oro);color:var(--vino2)}
+
+.sello-pos{position:absolute;z-index:5;left:50%;top:53%;width:112px;height:112px;margin:-56px 0 0 -56px;transition:opacity .35s,transform .35s}
+.sello-pos::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--oro);animation:onda 2.4s ease-out infinite;pointer-events:none}
+.abriendo .sello-pos{opacity:0;transform:scale(1.3)}
+.sello{position:relative;width:100%;height:100%;border:0;padding:0;cursor:pointer;display:grid;place-items:center;
+background:radial-gradient(circle at 35% 30%,#b13a58 0,#7d1d37 48%,#5b1226 100%);
+border-radius:47% 53% 50% 50%/52% 46% 54% 48%;
+box-shadow:0 8px 18px rgba(0,0,0,.6),inset 0 2px 3px rgba(255,255,255,.28),inset 0 -4px 6px rgba(0,0,0,.45);
+animation:late 2.4s ease-in-out infinite;-webkit-tap-highlight-color:transparent}
+.sello::before{content:"";position:absolute;inset:13px;border-radius:50%;border:2px solid rgba(0,0,0,.25);box-shadow:0 1px 0 rgba(255,255,255,.2)}
+.sello span{font-family:var(--serif);font-weight:700;font-size:46px;line-height:1;color:#70192f;text-shadow:0 1px 0 rgba(255,255,255,.28),0 -1px 0 rgba(0,0,0,.4)}
+.sobre-pista{position:absolute;z-index:4;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 11%);text-align:center;font-family:var(--sans);font-weight:600;font-size:13px;letter-spacing:.22em;color:var(--crema);animation:parpadeo 2.4s ease-in-out infinite;transition:opacity .3s}
+.abriendo .sobre-titulo,.abriendo .sobre-pista{opacity:0;animation:none}
+@keyframes late{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@keyframes onda{0%{transform:scale(.9);opacity:.8}100%{transform:scale(1.7);opacity:0}}
+@keyframes parpadeo{0%,100%{opacity:.55}50%{opacity:1}}
+
+/* ---------- INVITACIÓN ---------- */
+.marco{margin:10px;border:2px solid var(--oro);padding:5px}
+.marco>main{border:1px solid var(--oro)}
+.wrap{max-width:720px;margin:0 auto;padding:0 22px}
+section{padding:48px 0}
+.centro{text-align:center}
+.hero{min-height:calc(100vh - 38px);min-height:calc(100svh - 38px);display:flex;flex-direction:column;justify-content:center;align-items:center;padding:40px 22px;text-align:center}
+.colegio{font-family:var(--sans);font-weight:600;font-size:12px;letter-spacing:.2em;color:var(--oro);margin:0}
+.colegio-nombre{font-family:var(--serif);font-weight:500;font-size:clamp(18px,5vw,24px);margin:6px 0 0}
+.invit{font-family:var(--sans);font-weight:500;font-size:13px;letter-spacing:.4em;margin:48px 0 0;padding-left:.4em}
+h1{font-family:var(--serif);font-weight:700;font-size:clamp(56px,18.5vw,150px);line-height:1.1;letter-spacing:.06em;margin:4px 0 0;padding-left:.06em;
+color:var(--oro);background:linear-gradient(100deg,#b8923a 0%,#b8923a 35%,#F6E3A1 50%,#b8923a 65%,#b8923a 100%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:brillo 6s linear infinite}
+@keyframes brillo{from{background-position:100% 0}to{background-position:-100% 0}}
+.promo{font-family:var(--serif);font-weight:500;font-size:clamp(16px,4.4vw,22px);letter-spacing:.12em;margin:0;text-wrap:balance}
+.filete{width:0;height:1px;background:var(--oro);margin:32px auto;transition:width 1s ease .3s}
+.visto .filete,.filete.visto{width:120px}
+.lema{font-style:italic;font-size:clamp(22px,6vw,28px);line-height:1.35;color:var(--oro);margin:0 auto;max-width:440px;text-wrap:balance}
+.texto{max-width:420px;margin:24px auto 0;font-size:16px}
+.bajar{margin-top:36px;width:44px;height:44px;display:grid;place-items:center;color:var(--oro);animation:rebote 1.8s ease-in-out infinite}
+@keyframes rebote{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}
+
+.foto{margin:0}
+.foto-caja{overflow:hidden;border:2px solid var(--oro)}
+.foto img{display:block;width:100%;height:auto;transform:scale(1.12);transition:transform 2s ease}
+.foto.visto img{transform:scale(1)}
+.foto figcaption{font-style:italic;font-size:14px;margin-top:10px;opacity:.9}
+
+h2{font-family:var(--serif);font-weight:700;font-size:clamp(24px,6.5vw,30px);letter-spacing:.08em;color:var(--oro);margin:0 0 26px}
+.datos{display:grid;grid-template-columns:1fr 1fr;gap:26px 16px;max-width:520px;margin:0 auto}
+.dato.ancho{grid-column:1/-1}
+.rotulo{font-family:var(--sans);font-weight:600;font-size:11px;letter-spacing:.25em;color:var(--oro);margin:0 0 4px}
+.valor{font-family:var(--serif);font-weight:700;font-size:clamp(20px,5.6vw,26px);margin:0;line-height:1.25}
+.sub{font-size:15px;margin:6px 0 0}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;max-width:360px;margin:30px auto 0;padding:16px 24px;min-height:54px;background:var(--oro);color:var(--vino2);font-family:var(--sans);font-weight:600;font-size:14px;letter-spacing:.12em;text-decoration:none;border:2px solid var(--oro);position:relative;overflow:hidden;-webkit-tap-highlight-color:transparent;transition:background .2s,color .2s,transform .15s}
+.btn:active{transform:scale(.97)}
+.btn:hover{background:transparent;color:var(--oro)}
+.btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:destello 3.8s ease-in-out infinite}
+@keyframes destello{0%,60%{left:-60%}100%{left:130%}}
+.btn svg{flex:none}
+
+.cuenta{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:420px;margin:0 auto}
+.cuenta div{padding:14px 4px 10px;border:1px solid var(--oro)}
+.cuenta b{display:block;font-family:var(--serif);font-size:clamp(26px,8.5vw,40px);color:var(--oro);line-height:1.1;font-variant-numeric:tabular-nums}
+.cuenta span{font-family:var(--sans);font-size:10px;letter-spacing:.14em}
+.mensaje-cuenta{font-family:var(--serif);font-size:26px;color:var(--oro);margin:0}
+
+.lista{list-style:none;margin:0;padding:0;text-align:left;counter-reset:n}
+.lista li{counter-increment:n;font-family:var(--sans);font-weight:500;font-size:14px;letter-spacing:.02em;line-height:1.35;padding:11px 0 11px 40px;border-bottom:1px solid rgba(217,182,92,.35);position:relative}
+.lista li::before{content:counter(n,decimal-leading-zero);position:absolute;left:0;top:11px;color:var(--oro)}
+.js .lista li{opacity:0;transform:translateX(-14px);transition:opacity .5s ease,transform .5s ease;transition-delay:calc(var(--i)*60ms)}
+.js .lista.visto li{opacity:1;transform:none}
+.docente{margin-top:34px}
+.docente .valor{font-size:clamp(17px,4.8vw,22px)}
+footer{padding:8px 0 28px;font-size:14px;opacity:.9}
+
+.js .rev{opacity:0;transform:translateY(20px);transition:opacity .8s ease,transform .8s ease;transition-delay:calc(var(--d,0)*1s)}
+.js .rev.visto{opacity:1;transform:none}
+
+@media (min-width:640px){
+.marco{margin:16px;padding:6px}
+.wrap{padding:0 32px}
+.lista{columns:2;column-gap:36px}
+.lista li{break-inside:avoid;font-size:13px}
+.btn{width:auto;min-width:300px}
+}
+@media (prefers-reduced-motion:reduce){
+*,*::before,*::after{animation:none!important;transition-duration:.01ms!important;transition-delay:0s!important}
+html{scroll-behavior:auto}
+.js .rev,.js .lista li{opacity:1;transform:none}
+.filete{width:120px}.foto img{transform:none}
+h1{-webkit-text-fill-color:var(--oro);background:none}
+}
+.bot{margin-bottom: 30px;}
+</style>
+</head>
+<body>
+
+<audio id="audio-fondo" src="musica.mp3" loop preload="metadata"></audio>
+
+<div class="sobre" id="sobre" role="dialog" aria-label="Invitación sellada">
+<div class="pieza lado-i"></div>
+<div class="pieza lado-d"></div>
+<div class="pieza fondo"></div>
+<div class="solapa"><i></i></div>
+<div class="sobre-titulo">
+<p class="a">PROMOCIÓN 2026 · 6.° “D”</p>
+<!-- <p class="b">Estás invitado</p> -->
+<p class="c">NEXUS</p>
+<button class="btn-musica" id="btn-musica" type="button" aria-pressed="false" aria-label="Reproducir o pausar música">
+<svg id="icono-musica" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+<span id="texto-musica">REPRODUCIR MÚSICA</span>
+</button>
+</div>
+<div class="sello-pos"><button class="sello" id="sello" type="button" aria-label="Abrir la invitación"><span>N</span></button></div>
+<p class="sobre-pista">TOCA EL SELLO PARA ABRIR</p>
+</div>
+
+<div class="marco">
+<main id="main" inert>
+
+<header class="hero">
+<p class="colegio rev" style="--d:0">I.E. N° 36149 · ACOBAMBA</p>
+<p class="colegio-nombre rev" style="--d:.15">“José Antonio Encinas Franco”</p>
+<p class="invit rev" style="--d:.4">INVITACIÓN</p>
+<h1 class="rev" style="--d:.6">NEXUS</h1>
+<p class="promo rev" style="--d:.9">PROMOCIÓN 2026 · 6.° “D”</p>
+<div class="filete rev" style="--d:1.1"></div>
+<p class="lema rev" style="--d:1.3">“Nosotros estudiamos por un sueño”</p>
+<p class="texto rev" style="--d:1.6">Los alumnos del sexto grado “D” tienen el honor de invitarle a su Promoción 2026.</p>
+<a class="bajar rev" style="--d:2" href="#detalles" aria-label="Ver los detalles">
+<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+</a>
+</header>
+
+<section class="wrap" id="detalles">
+<div class="centro">
+<h2 class="rev">Te esperamos</h2>
+<div class="datos">
+<div class="dato rev" style="--d:.1"><p class="rotulo">FECHA</p><p class="valor">Viernes 18<br>de diciembre</p></div>
+<div class="dato rev" style="--d:.25"><p class="rotulo">HORA</p><p class="valor">4:00 p. m.</p></div>
+<div class="dato ancho rev" style="--d:.4"><p class="rotulo">LUGAR</p><p class="valor">Local “GALY”</p><p class="sub">Acobamba</p></div>
+</div>
+<a class="btn rev bot" style="--d:.5" href="https://www.google.com/maps/search/?api=1&query=5C6H%2B2VM%20Acobamba" target="_blank" rel="noopener">
+<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+CÓMO LLEGAR</a>
+</div>
+</section>
+
+<section class="wrap">
+<figure class="foto rev">
+<div class="foto-caja"><img src="foto-promocion.jpg" alt="Foto grupal de los alumnos del 6.° “D”, promoción NEXUS 2026, con uniforme guinda, junto a la docente asesora y el director" loading="lazy" decoding="async"></div>
+<figcaption class="centro">Promoción NEXUS 2026 · 6.° “D”</figcaption>
+</figure>
+</section>
+
+<section class="wrap centro" aria-live="off">
+<h2 class="rev">Faltan</h2>
+<div class="cuenta rev" id="cuenta" style="--d:.15">
+<div><b id="d">--</b><span>DÍAS</span></div>
+<div><b id="h">--</b><span>HORAS</span></div>
+<div><b id="m">--</b><span>MIN</span></div>
+<div><b id="s">--</b><span>SEG</span></div>
+</div>
+<p class="mensaje-cuenta" id="fin" hidden></p>
+</section>
+
+<section class="wrap">
+<h2 class="centro rev">Los protagonistas</h2>
+<ol class="lista" id="lista">
+<li>ANCALLE ESCOBAR, ROXANA</li>
+<li>CAMPOS JACOME, JHEREMY YOSUE</li>
+<li>CCATAMAYO ALEJO, SIXTO JESUS</li>
+<li>CUARES MANRIQUE, KATERIN XIOMARA</li>
+<li>CUAREZ SOLDEVILLA, LETICIA CAMILA</li>
+<li>DOLORIER HUAMAN, RICARDO</li>
+<li>ENRRIQUEZ FLORES, NAYELY SHARON</li>
+<li>ESCOBAR CHOCCE, YAZURI</li>
+<li>HUAYHUARIMA CCECCAÑO, JOHARI</li>
+<li>LAURA MANRIQUE, AKIRO ALEXANDER</li>
+<li>MALLMA LAURA, ESTEFHANO MILAN</li>
+<li>MARMANILLO FUENTES, QORI ESMERALDA</li>
+<li>OBREGON QUISPE, JHEIK EVANDER</li>
+<li>OCHOA AZAMBUJA, SAMIN CALEB</li>
+<li>OREJON PINO, ANYHELO JHEOVANNI</li>
+<li>PEDROZA PINCO, LUCERO</li>
+<li>QUISPE BASILIO, ABEL</li>
+<li>RUIZ TELLO, NESTOR ALONSO</li>
+<li>SANCHEZ CONDORI, JUAN LUIS</li>
+<li>SANCHEZ ROJAS, KALETH NICOLÁS</li>
+<li>TOVAR CCORA, LIZETH YENY</li>
+</ol>
+<div class="docente centro rev">
+<p class="rotulo">DOCENTE ASESORA</p>
+<p class="valor">Fiorella Yandira Rojas Cucho</p>
+</div>
+</section>
+
+<footer class="wrap centro">
+<div class="filete rev" style="margin-top:0"></div>
+<p class="rev" style="--d:.2">“Nosotros estudiamos por un sueño”<br>NEXUS · Promoción 2026</p>
+</footer>
+
+</main>
+</div>
+
+<script>
+(function(){
+var reducir=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var html=document.documentElement,sobre=document.getElementById('sobre'),sello=document.getElementById('sello'),main=document.getElementById('main');
+var btnMusica=document.getElementById('btn-musica'),textoMusica=document.getElementById('texto-musica'),audio=document.getElementById('audio-fondo');
+var abierto=false;
+
+function actualizarMusica(){
+var sonando=!audio.paused;
+btnMusica.setAttribute('aria-pressed',sonando?'true':'false');
+textoMusica.textContent=sonando?'PAUSAR MÚSICA':'REPRODUCIR MÚSICA';
+}
+
+btnMusica.addEventListener('click',function(e){
+e.stopPropagation();
+if(audio.paused){
+audio.play().then(actualizarMusica).catch(function(){
+textoMusica.textContent='SIN AUDIO DISPONIBLE';
+});
+}else{
+audio.pause();
+actualizarMusica();
+}
+});
+
+audio.addEventListener('play',actualizarMusica);
+audio.addEventListener('pause',actualizarMusica);
+
+/* lista escalonada */
+document.querySelectorAll('#lista li').forEach(function(li,i){li.style.setProperty('--i',i%12)});
+
+/* revelar al hacer scroll (solo después de abrir) */
+function observar(){
+var els=document.querySelectorAll('.rev,#lista');
+if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('visto')});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visto');io.unobserve(e.target)}})},{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+els.forEach(function(e){io.observe(e)});
+}
+
+function abrir(){
+if(abierto)return;abierto=true;
+sobre.classList.add('abriendo');
+var t1=reducir?0:900,t2=reducir?50:1900;
+setTimeout(function(){
+sobre.classList.add('sale');
+html.classList.remove('bloqueado');
+main.inert=false;
+window.scrollTo(0,0);
+observar();
+},t1);
+setTimeout(function(){sobre.remove()},t2);
+}
+sello.addEventListener('click',abrir);
+sobre.addEventListener('click',abrir);
+sello.focus({preventScroll:true});
+
+/* cuenta regresiva: viernes 18 dic 2026, 4:00 p. m. (Perú, UTC-5) */
+var meta=new Date('2026-12-18T16:00:00-05:00').getTime();
+var d=document.getElementById('d'),h=document.getElementById('h'),m=document.getElementById('m'),s=document.getElementById('s');
+var fin=document.getElementById('fin'),cuenta=document.getElementById('cuenta');
+function pad(n){return n<10?'0'+n:''+n}
+function tick(){
+var r=meta-Date.now();
+if(r<=0){cuenta.hidden=true;fin.hidden=false;fin.textContent=(Date.now()-meta<86400000)?'¡Hoy es el gran día!':'Gracias por acompañarnos.';return}
+var t=Math.floor(r/1000);
+d.textContent=Math.floor(t/86400);
+h.textContent=pad(Math.floor(t%86400/3600));
+m.textContent=pad(Math.floor(t%3600/60));
+s.textContent=pad(t%60);
+}
+tick();setInterval(tick,1000);
+})();
+</script>
+</body>
+</html>
